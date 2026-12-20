@@ -6,7 +6,7 @@
 **Forecasting:** volatility, liquidity and cash, payment volumes, collections
 
 #### Building now
-- **A real-time fraud system, designed in public.** One piece at a time: latency budgets, streaming, real-time features, label delay, serving and monitoring. [Follow the series on LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN)
+- **A real-time fraud system, designed in public.** One piece at a time: latency budgets, streaming, real-time features, label delay, serving and monitoring. [Follow the series on LinkedIn](https://www.linkedin.com/in/oluwatobi-mayungbo-3a567026b/)
 - **Open-source fixes** in forecasting and risk libraries. [See my pull requests](https://github.com/search?q=author%3AMelvTheGoat+is%3Apr+is%3Apublic&type=pullrequests)
 
 #### How I work
